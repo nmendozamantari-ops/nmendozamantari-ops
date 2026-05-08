@@ -3,6 +3,9 @@
 ```txt
 status: funcionando por pura fe
 ```
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?color=FF1493&center=true&vCenter=true&lines=chronicolly+online...;peleando+contra+bugs...;escapando+de+la+simulación...;pretendiendo+entender+el+error..." />
+</p>
 
 ```dart
 while(alive){
@@ -49,12 +52,6 @@ current build:
 + se ve estable
 - definitivamente no está estable
 ```
-
----
-
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?color=8B1A1A&center=true&vCenter=true&lines=chronically+online...;peleando+contra+bugs...;escapando+de+la+simulación...;pretendiendo+entender+el+error..." />
-</p>
 
 ---
 
