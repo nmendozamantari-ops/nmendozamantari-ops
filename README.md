@@ -4,7 +4,7 @@
 status: funcionando por pura fe
 ```
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?color=FF1493&center=true&vCenter=true&lines=chronicolly+online...;peleando+contra+bugs...;escapando+de+la+simulación...;pretendiendo+entender+el+error..." />
+<img src="https://readme-typing-svg.herokuapp.com/?color=FF1493&center=true&vCenter=true&lines=chronicolly+online?...;peleando+contra+bugs...;pretendiendo+entender+el+error..." />
 </p>
 
 ```dart
